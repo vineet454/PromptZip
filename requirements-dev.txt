@@ -1,0 +1,18 @@
+# Development Requirements
+
+# Testing
+pytest>=6.0
+pytest-cov>=2.10
+
+# Code Quality
+black>=21.0
+isort>=5.0
+flake8>=3.8
+
+# Documentation
+sphinx>=3.0
+sphinx-rtd-theme>=0.5
+
+# Utilities
+wheel>=0.36
+twine>=3.0

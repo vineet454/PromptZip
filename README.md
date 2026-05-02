@@ -250,49 +250,7 @@ PromptZip is extremely fast:
 - Works with prompts of any size
 - Minimal memory footprint
 
-## 🛠️ Development
 
-### Clone the Repository
-```bash
-git clone https://github.com/yourusername/PromptZip.git
-cd PromptZip
-```
-
-### Install Development Dependencies
-```bash
-pip install -e ".[dev]"
-```
-
-### Run Tests
-```bash
-python -m pytest tests/
-```
-
-### Run Linting
-```bash
-python -m black promptzip/
-python -m isort promptzip/
-```
-
-## 📝 White Paper / Documentation
-
-For detailed technical documentation, see [docs/README.md](docs/README.md)
-
-Key Papers and References:
-- Text compression algorithms
-- NLP preprocessing techniques
-- Token optimization for LLMs
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-### How to Contribute:
-1. Fork the repository: https://github.com/vineet454/PromptZip
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📄 License
 
@@ -306,21 +264,7 @@ Found a bug? Please create an issue on GitHub: [Issues](https://github.com/vinee
 
 Have questions? Start a discussion on [GitHub Discussions](https://github.com/vineet454/PromptZip/discussions)
 
-## 🙏 Acknowledgments
 
-- Inspired by the need to optimize LLM prompt usage
-- Built with Python and ❤️
-
-## 📈 Roadmap
-
-- [ ] Add more compression strategies
-- [ ] Semantic compression using linguistic analysis
-- [ ] Multi-language support
-- [ ] CLI tool for command-line usage
-- [ ] Web interface for online compression
-- [ ] Integration with popular LLM libraries (LangChain, etc.)
-- [ ] Performance benchmarking suite
-- [ ] Advanced metrics and analytics
 
 ## 📞 Contact
 
